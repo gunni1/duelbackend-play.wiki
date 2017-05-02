@@ -1,6 +1,6 @@
 Dieses Wiki dient der Aufgabenplanung und Dokumentation. 
 
-# Grundlegende Mechaniken
+# [Grundlegende Mechaniken](https://github.com/gunni1/duelbackend-play/wiki/Grundlegende-Mechaniken)
 * Avatare
 * Attributwerte und Bedeutung
 
