@@ -1,14 +1,14 @@
 Dieses Wiki dient der Aufgabenplanung und Dokumentation. 
 
-h1. Grundlegende Mechaniken
+# Grundlegende Mechaniken
 * Avatare
 * Attributwerte und Bedeutung
 
-h1. Simulationslogik
+# Simulationslogik
 * Berechnungsformeln für zufallsbehaftete und Zufallsfreie Ereignisse
 
-h1. REST-API
+# REST-API
 
-h1. Persistierung 
+# Persistierung 
 
 
