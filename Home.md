@@ -4,11 +4,11 @@ Dieses Wiki dient der Aufgabenplanung und Dokumentation.
 * Avatare
 * Attributwerte und Bedeutung
 
-# Simulationslogik
+# [Simulationslogik](https://github.com/gunni1/duelbackend-play/wiki/Simulationslogik)
 * Berechnungsformeln für zufallsbehaftete und Zufallsfreie Ereignisse
 
-# REST-API
+# [REST-API](https://github.com/gunni1/duelbackend-play/wiki/REST-API)
 
-# Persistierung 
+# [Persistierung](https://github.com/gunni1/duelbackend-play/wiki/Persistierung)
 
 
